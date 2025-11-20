@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <title>Travel and Tourism Website</title>
+</head>
+
+<body>
+    <main>
+        <!--Header section-->
+        <section class="header">
+            <div class="header__container">
+                <div class="top__header">
+                    <div class="top__header__left">
+                        <h1>Booking.com</h1>
+                    </div>
+                    <div class="top__header__right">
+                        <p>DKK</p>
+                        <img src="images/united-states-of-america.png" alt="">
+                        <span class="material-symbols-outlined">
+                            help
+                        </span>
+                        <button class="link">List your property</button>
+                        <button>Register</button>
+                        <button>Sign in</button>
+                    </div>
+                </div>
+                <div class="bottom__header">
+                    <button class="active"><span class="material-symbols-outlined">
+                            bed
+                        </span></i></i>Stays</button><button><span class="material-symbols-outlined">
+                            flight
+                        </span>Flights</button><button><span class="material-symbols-outlined">
+                            globe
+                        </span>Flight + Hotel</button><button><span class="material-symbols-outlined">
+                            directions_car
+                        </span>Car
+                        rental</button><button><span class="material-symbols-outlined">
+                            attractions
+                        </span>Attractions</button><button><span class="material-symbols-outlined">
+                            connecting_airports
+                        </span>Airport taxis</button>
+                </div>
+            </div>
+        </section>
+        <!--Hero section-->
+        <section class="hero">
+            <div class="hero__container">
+                <h1>Up to 15% off on rental cars</h1>
+                <button>Book a car now</button>
+            </div>
+            <!-- Search Container -->
+            <div class="search__container">
+                <div class="search__form">
+                    <div class="search__input__group">
+                        <span class="material-symbols-outlined">bed</span>
+                        <input type="text" placeholder="Where are you going?" class="search__input">
+                    </div>
+                    <div class="search__date__group">
+                        <div class="search__date__input">
+                            <span class="material-symbols-outlined">calendar_month</span>
+                            <input type="text" placeholder="Check-in date" class="date__input">
+                        </div>
+                        <!-- <span class="date__separator">—</span> -->
+                        <div class="search__date__input">
+                            <input type="text" placeholder="Check-out date" class="date__input">
+                        </div>
+                    </div>
+                    <div class="search__guests__group">
+                        <span class="material-symbols-outlined">person</span>
+                        <button class="search__guests__btn">2 adults · 0 children · 1 room</button>
+                        <span class="material-symbols-outlined">expand_more</span>
+                    </div>
+                    <button class="search__btn">Search</button>
+                </div>
+                <div class="search__checkbox">
+                    <input type="checkbox" id="flights">
+                    <label for="flights">I'm looking for flights</label>
+                </div>
+            </div>
+        </section>
+        <section class="explore">
+            <div class="explore__container">
+                <div class="bookings__container">
+                    <h2>Why Booking.com?</h2>
+                    <div class="bookings">
+                        <div class="bookings__box">
+                            <div class="bookings__box__img"><img src="images/FreeCancellation.png" alt=""></div>
+                            <h3>Book now, pay at the property</h3>
+                            <p>FREE cancellation on most rooms</p>
+                        </div>
+                        <div class="bookings__box">
+                            <div class="bookings__box__img"><img src="images/Reviews.png" alt=""></div>
+                            <h3>300M+ reviews from fellow travelers</h3>
+                            <p>Get trusted information from guests like you</p>
+                        </div>
+                        <div class="bookings__box">
+                            <div class="bookings__box__img"><img src="images/TripsGlobe.png" alt=""></div>
+                            <h3>2+ million properties worldwide</h3>
+                            <p>Hotels, guest houses, apartments, and more…</p>
+                        </div>
+                        <div class="bookings__box">
+                            <div class="bookings__box__img"><img src="images/CustomerSupport.png" alt=""></div>
+
+                            <h3>Trusted 24/7 customer service you can rely on</h3>
+                            <p>We're always here to help</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="offers_container">
+                    <div class="offers__title">
+                        <h3>Offers</h3>
+                        <p>Promotions, deals, and special offers for you</p>
+                    </div>
+                    <div class="offers__wrapper">
+                        <div class="offers">
+                            <p>Late Escape Deals</p>
+                            <h3>Go for a good time, not a long time</h3>
+                            <p>Squeeze out the last bit of sun with at least 15% off</p>
+                            <button>Find deals</button>
+                        </div>
+                        <div class="offers2">
+                            <p>Vacation rentals</p>
+                            <h3>Live the dream in a vacation home</h3>
+                            <p>Choose from houses, villas, cabins, and more</p>
+                            <button>Book yours</button>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="popular_container">
+                    <div class="popular__title">
+                        <div>
+                            <h3>Popular attractions in Copenhagen</h3>
+                            <p>Experience everything this city has to offer</p>
+                        </div>
+                        <div><a href="#">See all attractions</a></div>
+                    </div>
+                    <div class="popular__wrapper">
+                        <div class="popular__card">
+                            <div class="popular__card__img"><img src="images/tivoli.jpg" alt=""></div>
+
+                            <div class="popular__card__text">
+                                <h3>Tivoli Gardens Admission or Ride Ticket</h3>
+                                <div class="popular__card__text_pricing">
+                                    <p><span>Starting from</span> DKK 140</p>
+                                </div>
+                            </div>
+
+
+                        </div>
+                        <div class="popular__card">
+                            <div class="popular__card__img"><img src="images/cph.jpg" alt=""></div>
+
+                            <div class="popular__card__text">
+
+                                <h3>Copenhagen Sightseeing Classic Canal Tour With Live Guide</h3>
+                                <div class="popular__card__text_pricing">
+                                    <p><span>Starting from</span> DKK 177,73</p>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="popular__card">
+                            <div class="popular__card__img"><img src="images/cphcard.jpg" alt=""></div>
+
+                            <div class="popular__card__text">
+
+                                <h3>Copenhagen Card</h3>
+                                <div class="popular__card__text_pricing">
+                                    <p class="popular__card__text_pricing"><span>Starting from</span> DKK 559,25</p>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="popular__card">
+                            <div class="popular__card__img"><img src="images/walk.jpg" alt=""></div>
+
+                            <div class="popular__card__text">
+
+                                <h3>Copenhagen Highlights Walking Tour</h3>
+                                <div class="popular__card__text_pricing">
+                                    <p><span>Starting from</span> DKK 37,94</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="travel__container">
+                        <h2>Travel more, spend less</h2>
+                        <div class="travel">
+                            <div class="travel__left">
+                                <p>Sign in, save money</p>
+                                <p>Save 10% or more at participating properties – just look for the blue Genius label
+                                </p>
+                                <div class="travel__btn"><button>Sign</button>
+                                    <button class="travel__link__btn">Register</button>
+                                </div>
+
+                            </div>
+                            <div class="travel__img__container"><img src="images/GeniusGenericGiftBox.png" alt=""></div>
+                        </div>
+                    </div>
+                    <!--Trending Container-->
+                    <div class="trending__container">
+                        <div>
+                            <h2>Trending destinations</h2>
+                            <p>Most popular choices for travelers from Denmark</p>
+                        </div>
+
+                        <div class="trending">
+                            <div class="trending_top">
+                                <div class="trending__top__box">
+                                    <div class="trending__top__box_text">
+                                        <h3>Copenhagen</h3>
+                                        <img src="images/denmark.png" alt="">
+                                    </div>
+                                    <div class="trending__top__img__box">
+                                        <img src="images/688263.jpg" alt="">
+                                    </div>
+                                </div>
+                                <div class="trending__top__box">
+                                    <div class="trending__top__box_text">
+                                        <h3>Aarhus</h3>
+                                        <img src="images/denmark.png" alt="">
+                                    </div>
+                                    <div class="trending__top__img__box">
+                                        <img src="images/967605.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="trending__bottom">
+                                <div class="trending__bottom__box">
+                                    <div class="trending__bottom__box_text">
+                                        <h3>Hamburg</h3>
+                                        <img src="images/germany.png" alt="">
+                                    </div>
+                                    <div class="trending__bottom__img__box">
+                                        <img src="images/hamburg.jpg" alt="">
+                                    </div>
+                                </div>
+                                <div class="trending__bottom__box">
+                                    <div class="trending__bottom__box_text">
+                                        <h3>Berlin</h3>
+                                        <img src="images/germany.png" alt="">
+                                    </div>
+                                    <div class="trending__bottom__img__box">
+                                        <img src="images/berlin.jpg" alt="">
+                                    </div>
+                                </div>
+                                <div class="trending__bottom__box">
+                                    <div class="trending__bottom__box_text">
+                                        <h3>London</h3>
+                                        <img src="images/germany.png" alt="">
+                                    </div>
+                                    <div class="trending__bottom__img__box">
+                                        <img src="images/london.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="deals__container">
+                        <div>
+                            <h2>Deals for the weekend</h2>
+                            <p>Pick a vibe and explore the top destinations in Denmark</p>
+                        </div>
+                        <div class="deals__wrapper">
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/1.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Bob W Østerbro Copenhagen</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+                                        <div class="offer__label">
+                                            <p>Limited-time Deal</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="price__label">
+                                        <p><span>2 nights</span>
+                                            <span>DKK 3,421</span>
+                                            DKK 2,394
+                                        </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/2.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Aarhus - cozy house, 10 min </h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+                                        <div class="offer__label">
+                                            <p>Limited-time Deal</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/3.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>CAB20</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+                                        <div class="offer__label">
+                                            <p>Limited-time Deal</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/4.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Comfort Hotel Copenhagen Airport</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+                                        <div class="offer__label">
+                                            <p>Limited-time Deal</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/5.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Ruby Lotti Hotel Hamburg</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+                                        <div class="offer__label">
+                                            <p>Limited-time Deal</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/6.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Ruby Lotti Hotel Hamburg</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+                                        <div class="offer__label">
+                                            <p>Limited-time Deal</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Trip Planner Container-->
+                    <div class="trip__planner__container">
+                        <div>
+                            <h2>Trip Planner</h2>
+                            <p>Plan your trip to Copenhagen</p>
+                        </div>
+                        <div class="trip__planner__wrapper">
+                            <div class="trip__planner__card__wrapper__title">
+                                <button class="active">Spa Retreats</button><button>Hiking Trails</button><button>Beach
+                                    Destinations</button><button>Historical Sites</button><button>Cultural
+                                    Experiences</button><button>Adventure Activities</button><button>Family-Friendly
+                                    Destinations</button>
+                            </div>
+                            <div class="trip__planner__card__wrapper">
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/1.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Copenhagen</h3>
+                                        <p>0.1 m from Copenhagen</p>
+                                    </div>
+                                </div>
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/2.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Roskilde</h3>
+                                        <p>32 km from Copenhagen</p>
+                                    </div>
+                                </div>
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/3.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Frederiksborg Castle</h3>
+                                        <p>40 km from Copenhagen</p>
+                                    </div>
+                                </div>
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/4.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Odense</h3>
+                                        <p>104 km from Copenhagen</p>
+                                    </div>
+                                </div>
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/4.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Aarhus</h3>
+                                        <p>142 km from Copenhagen</p>
+                                    </div>
+                                </div>
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/4.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Silkeborg</h3>
+                                        <p>116 km from Copenhagen</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--End of Trip Planner Container-->
+
+
+                    <!--Adventure container-->
+                    <div class="adventure__container">
+                        <div class="adventure__content">
+                            <div class="adventure__title">
+                                <h3>Want to feel at home on your next adventure?</h3>
+                                <button>Discover vacation rentals</button>
+                            </div>
+                        </div>
+
+                        <div class="adventure__img__container__wrapper">
+
+                            <img src="images/adventure.png" alt="">
+                        </div>
+                    </div>
+
+                    <!--End of Adventure container-->
+                    <!--Explore Denmark Container-->
+                    <div class="trip__planner__container">
+                        <div>
+                            <h2>Explore Denmark</h2>
+                            <p>These popular destinations have a lot to offer</p>
+                        </div>
+                        <div class="trip__planner__wrapper">
+
+                            <div class="trip__planner__card__wrapper">
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/1.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Copenhagen</h3>
+                                        <p>0.1 m from Copenhagen</p>
+                                    </div>
+                                </div>
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/2.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Roskilde</h3>
+                                        <p>32 km from Copenhagen</p>
+                                    </div>
+                                </div>
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/3.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Frederiksborg Castle</h3>
+                                        <p>40 km from Copenhagen</p>
+                                    </div>
+                                </div>
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/4.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Odense</h3>
+                                        <p>104 km from Copenhagen</p>
+                                    </div>
+                                </div>
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/4.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Aarhus</h3>
+                                        <p>142 km from Copenhagen</p>
+                                    </div>
+                                </div>
+                                <div class="trip__planner__card">
+                                    <div class="trip__planner__card__img"><img src="images/4.jpg" alt=""></div>
+                                    <div class="trip__planner__card__text">
+                                        <h3>Silkeborg</h3>
+                                        <p>116 km from Copenhagen</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--End of Explore Denmark Container-->
+
+                    <!--Properties Container-->
+                    <div class="properties__container">
+                        <div>
+                            <h2>Explore Denmark</h2>
+
+                        </div>
+                        <div class="properties__wrapper">
+
+                            <div class="properties__card__wrapper">
+                                <div class="properties__card">
+                                    <div class="properties__card__img"><img src="images/1.jpg" alt=""></div>
+                                    <div class="properties__card__text">
+                                        <h3>Hotels</h3>
+
+                                    </div>
+                                </div>
+                                <div class="properties__card">
+                                    <div class="properties__card__img"><img src="images/2.jpg" alt=""></div>
+                                    <div class="properties__card__text">
+                                        <h3>Apartments</h3>
+
+                                    </div>
+                                </div>
+                                <div class="properties__card">
+                                    <div class="properties__card__img"><img src="images/3.jpg" alt=""></div>
+                                    <div class="properties__card__text">
+                                        <h3>Villas</h3>
+
+                                    </div>
+                                </div>
+                                <div class="properties__card">
+                                    <div class="properties__card__img"><img src="images/4.jpg" alt=""></div>
+                                    <div class="properties__card__text">
+                                        <h3>Resorts</h3>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <!--End of Properties Container-->
+
+                    <!--properties Container-->
+                    <div class="deals__container">
+                        <div>
+                            <h2>Stay at our top unique properties</h2>
+                            <p>From castles and villas to boats and igloos, we have it all</p>
+                        </div>
+                        <div class="deals__wrapper">
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/1.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Bob W Østerbro Copenhagen</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/2.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Aarhus - cozy house, 10 min </h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/3.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>CAB20</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/4.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Comfort Hotel Copenhagen Airport</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/5.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Ruby Lotti Hotel Hamburg</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/6.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Ruby Lotti Hotel Hamburg</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Homes Container-->
+                    <div class="deals__container">
+                        <div>
+                            <h2>Homes guests love</h2>
+
+                        </div>
+                        <div class="deals__wrapper">
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/1.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Bob W Østerbro Copenhagen</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="price__label">
+                                        <p><span>2 nights</span>
+                                            <span>DKK 3,421</span>
+                                            DKK 2,394
+                                        </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/2.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Aarhus - cozy house, 10 min </h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/3.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>CAB20</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/4.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Comfort Hotel Copenhagen Airport</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/5.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Ruby Lotti Hotel Hamburg</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+                                        <div class="offer__label">
+                                            <p>Limited-time Deal</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deals">
+                                <div class="deals__img__container"><img src="images/6.jpg" alt="">
+                                    <div class="heart__container"><i class="fa-regular fa-heart"></i></div>
+                                </div>
+                                <div class="deals__text__container">
+                                    <div class="deals__text__container__title">
+                                        <h3>Ruby Lotti Hotel Hamburg</h3>
+                                        <p>Hamburg, Germany</p>
+                                        <div class="deals__text__container__label">
+                                            <div class="deals__text__container__label__left">
+                                                <p>9.1</p>
+                                            </div>
+                                            <div class="deals__text__container__label__right">
+                                                <p>Wonderful</p>
+                                                <p>4,308 reviews</p>
+                                            </div>
+                                        </div>
+                                        <div class="offer__label">
+                                            <p>Limited-time Deal</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="price__label">
+                                        <span>2 nights</span>
+                                        <span>DKK 3,421</span>
+                                        DKK 2,394
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer__container">
+            <!-- Popular with travelers section -->
+            <div class="footer__popular">
+                <h2>Popular with travelers from Denmark</h2>
+                <div class="footer__tabs">
+                    <button class="footer__tab active">Domestic cities</button>
+                    <button class="footer__tab">International cities</button>
+                    <button class="footer__tab">Regions</button>
+                    <button class="footer__tab">Countries</button>
+                    <button class="footer__tab">Places to stay</button>
+                </div>
+                <div class="footer__cities">
+                    <div class="footer__cities__grid">
+                        <a href="#">Copenhagen hotels</a>
+                        <a href="#">Aarhus hotels</a>
+                        <a href="#">Odense hotels</a>
+                        <a href="#">Aalborg hotels</a>
+                        <a href="#">Herning hotels</a>
+                        <a href="#">Vejle hotels</a>
+                        <a href="#">Horsens hotels</a>
+                        <a href="#">Silkeborg hotels</a>
+                        <a href="#">Kolding hotels</a>
+                        <a href="#">Sønderborg hotels</a>
+                        <a href="#">Esbjerg hotels</a>
+                        <a href="#">Randers hotels</a>
+                        <a href="#">Roskilde hotels</a>
+                        <a href="#">Viborg hotels</a>
+                        <a href="#">Skagen hotels</a>
+                        <a href="#">Rønne hotels</a>
+                        <a href="#">Kalundborg hotels</a>
+                        <a href="#">Fredericia hotels</a>
+                        <a href="#">Svendborg hotels</a>
+                        <a href="#">Ribe hotels</a>
+                        <a href="#">Helsingør hotels</a>
+                        <a href="#">Nykøbing Falster hotels</a>
+                        <a href="#">Ringkøbing hotels</a>
+                        <a href="#">Rødvig hotels</a>
+                        <a href="#">Billund hotels</a>
+                    </div>
+                    <button class="footer__show__more">
+                        <span class="material-symbols-outlined">add</span>
+                        Show more
+                    </button>
+                </div>
+            </div>
+
+            <!-- Footer navigation links -->
+            <div class="footer__nav">
+                <div class="footer__nav__column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Manage your trips</a></li>
+                        <li><a href="#">Contact Customer Service</a></li>
+                        <li><a href="#">Safety Resource Center</a></li>
+                    </ul>
+                </div>
+                <div class="footer__nav__column">
+                    <h4>Discover</h4>
+                    <ul>
+                        <li><a href="#">Genius loyalty program</a></li>
+                        <li><a href="#">Seasonal and holiday deals</a></li>
+                        <li><a href="#">Travel articles</a></li>
+                        <li><a href="#">Booking.com for Business</a></li>
+                        <li><a href="#">Traveller Review Awards</a></li>
+                        <li><a href="#">Car rental</a></li>
+                        <li><a href="#">Flight finder</a></li>
+                        <li><a href="#">Restaurant reservations</a></li>
+                        <li><a href="#">Booking.com for Travel Agents</a></li>
+                    </ul>
+                </div>
+                <div class="footer__nav__column">
+                    <h4>Terms and settings</h4>
+                    <ul>
+                        <li><a href="#">Manage cookie settings</a></li>
+                        <li><a href="#">Privacy & cookies</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Accessibility Statement</a></li>
+                        <li><a href="#">Dispute resolution</a></li>
+                        <li><a href="#">Modern Slavery Statement</a></li>
+                        <li><a href="#">Human Rights Statement</a></li>
+                        <li><a href="#">Manage personalized recommendations</a></li>
+                    </ul>
+                </div>
+                <div class="footer__nav__column">
+                    <h4>Partners</h4>
+                    <ul>
+                        <li><a href="#">Extranet login</a></li>
+                        <li><a href="#">Partner help</a></li>
+                        <li><a href="#">List your property</a></li>
+                        <li><a href="#">Become an affiliate</a></li>
+                    </ul>
+                </div>
+                <div class="footer__nav__column">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">About Booking.com</a></li>
+                        <li><a href="#">How We Work</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Press center</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Investor relations</a></li>
+                        <li><a href="#">Corporate contact</a></li>
+                        <li><a href="#">Content guidelines and reporting</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer bottom with currency selector -->
+            <div class="footer__bottom">
+                <div class="footer__currency">
+                    <img src="images/united-states-of-america.png" alt="Currency flag">
+                    <span>DKK</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
